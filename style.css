@@ -1,0 +1,146 @@
+/* Global Layout */
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.container {
+  max-width: 420px;
+  margin: auto;
+  padding: 1rem;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Card */
+.converter-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 1.5rem;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+  animation: fadeIn 0.7s ease;
+}
+
+label {
+  display: block;
+  margin: 0.8rem 0 0.3rem;
+}
+
+/* Inputs & Selects – tightened height */
+select,
+input {
+  width: 100%;
+  padding: 0.4rem 0.7rem;        /* ↓ smaller vertical padding */
+  border: none;
+  border-radius: 14px;
+  margin-bottom: 1.2rem;
+  font-size: 0.95rem;
+  background: #f8f9fb;
+  color: #333;
+  line-height: 1.1;
+  height: 2.2rem;               /* fixed compact height */
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  background: #4aa3ff;
+  color: #fff;
+  border: none;
+  padding: 0.7rem;
+  margin-top: 0.3rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: #3188e0;
+}
+
+/* Alerts and Results */
+.alert {
+  margin-top: 1rem;
+  padding: 0.8rem;
+  border-radius: 8px;
+  background: #ff4d4d;
+  color: #fff;
+  text-align: center;
+  animation: shake 0.4s;
+}
+
+.result-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #4aa3ff;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  animation: fadeIn 0.5s ease;
+}
+
+/* History */
+.history-section {
+  margin-top: 2rem;
+}
+.history-section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.6rem;
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+  padding-bottom: 0.3rem;
+}
+#historyList {
+  list-style: none;
+  padding-left: 0;
+}
+#historyList li {
+  background: rgba(255,255,255,0.1);
+  margin-bottom: 0.5rem;
+  padding: 0.6rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+/* Hidden utility */
+.hidden { display: none; }
+
+/* Responsive */
+@media (max-width: 480px) {
+  .container { padding: 0.8rem; }
+  .converter-card { padding: 1.2rem; }
+  select,
+  input { height: 2.4rem; } /* tiny bump for touch comfort */
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Number System Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Number System Converter</h1>
+
+    <div class="converter-card">
+      <label for="fromBase">From:</label>
+      <select id="fromBase">
+        <option value="2">Binary (base 2)</option>
+        <option value="8">Octal (base 8)</option>
+        <option value="10" selected>Decimal (base 10)</option>
+        <option value="16">Hexadecimal (base 16)</option>
+      </select>
+
+      <label for="toBase">To:</label>
+      <select id="toBase">
+        <option value="2">Binary (base 2)</option>
+        <option value="8">Octal (base 8)</option>
+        <option value="10">Decimal (base 10)</option>
+        <option value="16">Hexadecimal (base 16)</option>
+      </select>
+
+      <input id="inputNumber" type="text" placeholder="Enter a number…" />
+      <button id="convertBtn">Convert</button>
+    </div>
+
+    <div id="error" class="alert hidden"></div>
+
+    <div id="resultBox" class="result-box hidden"></div>
+
+    <section class="history-section">
+      <h2>History</h2>
+      <ul id="historyList"></ul>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <p>Code by <strong>Shafique</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
